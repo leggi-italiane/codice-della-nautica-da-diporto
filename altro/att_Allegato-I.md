@@ -1,0 +1,13 @@
+## Allegato I
+
+COMPONENTI
+
+1. Protezione antincendio per motori entrobordo e entrobordo con comando fuoribordo («sterndrive»).
+
+2. Dispositivo che impedisce l'avviamento dei motori fuoribordo con marcia innestata.
+
+3. Timone a ruota, meccanismo e cavi di comando.
+
+4. Serbatoi destinati a impianti fissi e tubazioni del carburante.
+
+5. Boccaporti e oblo' prefabbricati.
