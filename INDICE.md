@@ -71,6 +71,7 @@
 - [art. 55](art-055.md)
 - [Art. 56. · Inosservanza di norme in materia di costruzione e progettazione di unita' da diporto](art-056.md)
 - [Art. 57. · Rapporto delle violazioni](art-057.md)
+- [Art. 57-bis. · Vendita e somministrazione dibevande alcoliche. Inquinamento acustico](art-057-bis.md)
 - [Titolo VI DISPOSIZIONI COMPLEMENTARI, TRANSITORIE E FINALI](altro/chp_XIII.md)
 - [Art. 58. · Durata dei procedimenti](art-058.md)
 - [Art. 59. · Arrivi e partenze delle unita' da diporto](art-059.md)
