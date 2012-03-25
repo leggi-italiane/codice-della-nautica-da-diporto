@@ -60,6 +60,7 @@
 - [Art. 47. · Noleggio di unita' da diporto](art-047.md)
 - [Art. 48. · Obblighi del noleggiante](art-048.md)
 - [Art. 49. · Obblighi del noleggiatore](art-049.md)
+- [Art. 49-bis. · (Noleggio occasionale).](art-049-bis.md)
 - [Capo III Mediatore per le unita' da diporto](altro/chp_X.md)
 - [Art. 50. · Ruoli dei mediatori per le unita' da diporto](art-050.md)
 - [Art. 51. · Abilitazione all'esercizio della professione di mediatore](art-051.md)
