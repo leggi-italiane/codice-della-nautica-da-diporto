@@ -1,37 +1,43 @@
 ## Allegato VIII
 
-DICHIARAZIONE SCRITTA DI CONFORMITA'
+Dichiarazione di conformita' UE N. xxxxx(1)
 
-1. La dichiarazione scritta di conformita' alle disposizioni della direttiva deve accompagnare:
+1. N. xxxxx (Prodotto: prodotto, lotto, tipo o numero di serie):
 
-a) le unita' da diporto e le moto d'acqua e deve essere allegata al manuale del proprietario (allegato II, paragrafo A, punto 2.5);
+2. Nome e indirizzo del fabbricante o del suo rappresentante autorizzato \[il rappresentante autorizzato deve indicare anche la ragione sociale e l'indirizzo del fabbricante\] o dell'importatore privato.
 
-b) i componenti di cui all'allegato I;
+3. La presente dichiarazione di conformita' e' rilasciata sotto l'esclusiva responsabilita' del fabbricante o dell'importatore privato, o di chiunque immette sul mercato o metta in servizio un motore di propulsione o un'unita' da diporto dopo una modifica o conversione rilevante dello stesso o della stessa, di chiunque modifichi la destinazione d'uso di un'unita' da diporto non contemplata nel campo di applicazione della direttiva 2013/53/UE in modo da farla rientrare nel suo ambito di applicazione applicando le procedure previste prima dell'immissione sul mercato o della sua messa in servizio, o chiunque immetta sul mercato un'unita' da diporto costruita per uso personale prima della scadenza del periodo di cinque anni decorrente dalla messa in servizio dell'unita' da diporto.
 
-c) i motori di propulsione e deve essere allegata al manuale del proprietario (allegato II, paragrafo B, punto 4).
+4. Oggetto della dichiarazione (identificazione del prodotto che ne consenta la rintracciabilita'. Essa puo' comprendere una fotografia, se opportuno).
 
-2. La dichiarazione scritta di conformita' deve comprendere i seguenti elementi, ed essere redatta nella lingua o nelle lingue di cui all'allegato II, paragrafo A, punto 2.5:
+5. L'oggetto della dichiarazione di cui al punto 4 e' conforme alla pertinente normativa di armonizzazione dell'Unione.
 
-a) nome e indirizzo del costruttore o del suo mandatario stabilito nella Comunita', ragione sociale e indirizzo completo; il mandatario deve indicare anche la ragione sociale e l'indirizzo del costruttore;
+6. Riferimento alle pertinenti norme armonizzate utilizzate o riferimenti alle altre specifiche tecniche in relazione alle quali e' dichiarata la conformita'.
 
-b) descrizione del prodotto definito al punto 1 - descrizione del prodotto di cui trattasi: marca, tipo, numero di serie (se del caso);
+7. Se del caso, l'organismo notificato ... (nome, numero) ha effettuato ... (descrizione dell'intervento) e rilasciato il certificato.
 
-c) riferimenti alle pertinenti norme armonizzate utilizzate o riferimenti alle specifiche in relazione alle quali e' dichiarata la conformita';
+8. Identificazione del firmatario abilitato a impegnare il fabbricante o il suo rappresentante autorizzato
 
-d) se del caso, riferimento alle altre direttive comunitarie applicate;
+9. Indicazioni complementari:
 
-e) se del caso, riferimento all'attestato CE del tipo rilasciato da un organismo notificato;
+La dichiarazione di conformita' UE include una dichiarazione del fabbricante del motore di propulsione e della persona che adatta un motore conformemente all'articolo 6, paragrafo 4, lettere b) e c), secondo cui:
 
-f) se del caso, nome e indirizzo dell'organismo notificato;
+a) se installato in un'unita' da diporto secondo le istruzioni di installazione che accompagnano il motore, quest'ultimo soddisfera':
 
-g) identificazione della persona autorizzata a firmare a nome del costruttore o del suo mandatario stabilito nella Comunita'.
+1) i requisiti relativi alle emissioni di scarico previsti dal presente decreto;
 
-3. Per quanto riguarda:
+2) i valori limite di cui alla direttiva 97/68/CE per quanto riguarda i motori omologati conformemente alla direttiva 97/68/CE che sono conformi ai limiti di emissione della fase III A, della fase III B o della fase IV per i motori ad accensione spontanea utilizzati in applicazioni diverse dalla propulsione di navi della navigazione interna, di locomotive e di automotrici ferroviarie, come previsto all'allegato I, punto 4.1.2, di tale direttiva; o
 
-i motori di propulsione entrobordo e entrobordo con comando a poppa senza scarico integrato;
+3) i valori limite di cui al regolamento (CE) n. 595/2009 per quanto riguarda i motori omologati conformemente a tale regolamento.
 
-i motori omologati a norma del provvedimento che recepisce la direttiva 97/68/CE, conformi alla fase II di cui al punto 4.2.3 dell'allegato I della stessa;
+Il motore non deve essere messo in servizio finche' l'unita' da diporto in cui deve essere installato sia stata dichiarata conforme, se previsto, con la pertinente disposizione del presente decreto.
 
-i motori omologati a norma della direttiva 88/77/CEE,
+Se il motore e' stato immesso sul mercato durante l'ulteriore periodo transitorio di cui all'articolo 46, comma 2, la dichiarazione di conformita' UE ne fa menzione.
 
-la dichiarazione scritta di conformita' include, oltre alle informazioni di cui al punto 2, una dichiarazione del costruttore attestante che il motore e' conforme ai requisiti relativi alle emissioni di gas di scarico stabiliti dal presente decreto, se installato su un'unita' da diporto conformemente alle istruzioni fornite dal costruttore, e che tale motore non deve essere messo in servizio finche' l'imbarcazione da diporto in cui deve essere installato non e' stata dichiarata conforme, ove previsto, con la pertinente disposizione del decreto.
+Firmato a nome e per conto di:
+
+(Luogo e data di rilascio)
+
+(nome, funzione) (firma)
+
+(1) L'attribuzione di un numero alla dichiarazione di conformita' e' facoltativa.
