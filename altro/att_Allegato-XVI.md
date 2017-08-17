@@ -2,66 +2,120 @@
 
 Tabella A
 
-DIRITTI E COMPENSI PER PRESTAZIONI E SERVIZI IN MATERIA
+DIRITTI E COMPENSI PER PRESTAZIONI
 
-DI NAUTICA DA DIPORTO
+E SERVIZI IN MATERIA DI NAUTICA DA DIPORTO
 
-Visite di accertamento e stazzatura navi da diporto di tipo non omologato e rilascio di certificazioni di collaudo e di stazza
+\+-----------------------------+-------------+
 
-300 euro
+|Visite di accertamento e | |
 
-Visite periodiche ed occasionali navi da diporto
+|stazzatura navi da diporto di| |
 
-75 euro
+|tipo non omologato e rilascio| |
 
-Stazzatura o ristazzatura di navi da diporto e rilascio certificazioni
+|di certificazioni di collaudo| |
 
-25 euro
+|e di stazza | 351,30 euro|
 
-Rilascio licenze di navigazione
+\+-----------------------------+-------------+
 
-25 euro
+|Visite periodiche ed | |
 
-Aggiornamento licenze di navigazione
+|occasionali navi da diporto | 87,83 euro|
 
-15 euro
+\+-----------------------------+-------------+
 
-Rilascio certificato d'uso motore
+|Stazzatura o ristazzatura di | |
 
-20 euro
+|navi da diporto e rilascio | |
 
-Aggiornamento certificato d'uso motore
+|certificazioni | 29,28 euro|
 
-10 euro
+\+-----------------------------+-------------+
 
-Esame per il conseguimento delle patenti nautiche di categoria A e C
+|Rilascio licenze di | |
 
-25 euro
+|navigazione | 29,28 euro|
 
-Esame per il conseguimento della patente nautica per navi da diporto
+\+-----------------------------+-------------+
 
-100 euro
+|Aggiornamento licenze di | |
 
-Iscrizione nei registri di imbarcazioni e navi
+|navigazione | 17,58 euro|
 
-30 euro
+\+-----------------------------+-------------+
 
-Rinnovo licenze
+|Rilascio certificato d'uso | |
 
-25 euro
+|motore | 23,42 euro|
 
-Trascrizione nei registri di atti relativi alla proprieta' e di altri atti e domande per i quali occorre la trascrizione; iscrizione o cancellazione di ipoteche; rilascio estratto dai registri.
+\+-----------------------------+-------------+
 
-20 euro
+|Aggiornamento certificato | |
 
-Copia di un documento
+|d'uso motore | 11,70 euro|
 
-10 euro
+\+-----------------------------+-------------+
 
-Rilascio di un duplicato
+|Esame per il conseguimento | |
 
-25 euro
+|delle patenti nautiche di | |
 
-Autorizzazione alla navigazione temporanea e licenza provvisoria di navigazione
+|categoria A e C | 29,28 euro|
 
-20 euro
+\+-----------------------------+-------------+
+
+|Esami per il conseguimento | |
+
+|della patente nautica per | |
+
+|navi da diporto | 117,10 euro|
+
+\+-----------------------------+-------------+
+
+|Iscrizione nei registri di | |
+
+|imbarcazioni e navi | 35,13 euro|
+
+\+-----------------------------+-------------+
+
+|Rinnovo licenze | 29,28 euro|
+
+\+-----------------------------+-------------+
+
+|Trascrizione nei registri di | |
+
+|atti relativi alla proprieta'| |
+
+|e di altri atti e domande per| |
+
+|i quali occorre la | |
+
+|trascrizione; iscrizione o | |
+
+|cancellazione di ipoteche; | |
+
+|rilascio estratto dai | |
+
+|registri | 23,42 euro|
+
+\+-----------------------------+-------------+
+
+|Copia di un documento | 11,70 euro|
+
+\+-----------------------------+-------------+
+
+|Rilascio di un duplicato | 29,28 euro|
+
+\+-----------------------------+-------------+
+
+|Autorizzazione alla | |
+
+|navigazione temporanea e | |
+
+|licenza provvisoria di | |
+
+|navigazione | 23,42 euro|
+
+\+-----------------------------+-------------+
