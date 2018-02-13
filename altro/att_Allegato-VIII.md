@@ -20,7 +20,7 @@ Dichiarazione di conformita' UE N. xxxxx(1)
 
 9. Indicazioni complementari:
 
-La dichiarazione di conformita' UE include una dichiarazione del fabbricante del motore di propulsione e della persona che adatta un motore conformemente all'articolo 6, paragrafo 4, lettere b) e c), secondo cui:
+La dichiarazione di conformita' UE include una dichiarazione del fabbricante del motore di propulsione e della persona che adatta un motore conformemente all'articolo 5, comma 4, lettere b) e c), del decreto legislativo 11 gennaio 2016, n. 5, secondo cui:
 
 a) se installato in un'unita' da diporto secondo le istruzioni di installazione che accompagnano il motore, quest'ultimo soddisfera':
 
