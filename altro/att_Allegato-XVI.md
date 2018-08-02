@@ -6,68 +6,86 @@ DIRITTI E COMPENSI PER PRESTAZIONI
 
 E SERVIZI IN MATERIA DI NAUTICA DA DIPORTO
 
-Visite di accertamento e stazzatura navi da diporto di tipo non omologato e rilascio di certificazioni di collaudo e di stazza
+\+------------------------------------------------+----------------+
 
-351,30 euro
+|Visite di accertamento e stazzatura navi da | |
 
-Visite periodiche ed occasionali navi da diporto
+|diporto di tipo non omologato e rilascio di | |
 
-87,83 euro
+|certificazioni di collaudo e di stazza | 354,81 euro|
 
-Stazzatura o ristazzatura di navi da diporto e rilascio certificazioni
+\+--------------------------------------------------+----------------+
 
-29,28 euro
+|Visite periodiche ed occasionali navi da diporto | 88,71 euro|
 
-Rilascio licenze di navigazione
+\+--------------------------------------------------+----------------+
 
-29,28 euro
+|Stazzatura o ristazzatura di navi da diporto e | |
 
-Aggiornamento licenze di navigazione
+|rilascio certificazioni | 29,57 euro|
 
-17,58 euro
+\+--------------------------------------------------+----------------+
 
-Rilascio certificato d'uso motore
+|Rilascio licenze di navigazione | 29,57 euro|
 
-23,42 euro
+\+--------------------------------------------------+----------------+
 
-Aggiornamento certificato d'uso motore
+|Aggiornamento licenze di navigazione | 17,76 euro|
 
-11,70 euro
+\+--------------------------------------------------+----------------+
 
-Esame per il conseguimento delle patenti nautiche di categoria A e C
+|Rilascio certificato d'uso motore | 23,65 euro|
 
-29,28 euro
+\+--------------------------------------------------+----------------+
 
-Esami per il conseguimento della patente nautica per navi da diporto
+|Aggiornamento certificato d'uso motore | 11,82 euro|
 
-117,10 euro
+\+--------------------------------------------------+----------------+
 
-Iscrizione nell'Archivio
+|Esame per il conseguimento delle patenti nautiche | |
 
-telematico centrale del-
+|di categoria A e C | 29,57 euro|
 
-le unita' da diporto
+\+--------------------------------------------------+----------------+
 
-(ATCN)
+|Esame per il conseguimento della patente nautica | |
 
-35,13 euro
+|per navi da diporto | 118,27 euro|
 
-Rinnovo licenze
+\+--------------------------------------------------+----------------+
 
-29,28 euro
+|Iscrizione nell'Archivio telematico centrale delle| |
 
-Trascrizione nei registri di atti relativi alla proprieta' e di altri atti e domande per i quali occorre la trascrizione; iscrizione o cancellazione di ipoteche; rilascio estratto dai registri
+|unita' da diporto (ATCN) | 35,48 euro|
 
-23,42 euro
+\+--------------------------------------------------+----------------+
 
-Copia di un documento
+|Rinnovo licenze | 29,57 euro|
 
-11,70 euro
+\+--------------------------------------------------+----------------+
 
-Rilascio di un duplicato
+|Trascrizione nei registri di atti relativi alla | |
 
-29,28 euro
+|proprieta' e di altri atti e domande per i quali | |
 
-Autorizzazione alla navigazione temporanea e licenza provvisoria di navigazione
+|occorre la trascrizione; iscrizione o | |
 
-23,42 euro
+|cancellazione di ipoteche; rilascio estratto dai | |
+
+|registri. | 23,65 euro|
+
+\+--------------------------------------------------+----------------+
+
+|Copia di un documento | 11,82 euro|
+
+\+--------------------------------------------------+----------------+
+
+|Rilascio di un duplicato | 29,57 euro|
+
+\+--------------------------------------------------+----------------+
+
+|Autorizzazione alla navigazione temporanea e | |
+
+|licenza provvisoria di navigazione | 23,65 euro|
+
+\+--------------------------------------------------+----------------+
