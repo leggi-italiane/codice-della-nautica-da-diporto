@@ -18,7 +18,7 @@ f) da 501 a 750 posti barca: venti;
 
 g) oltre 750 posti barca: venticinque.
 
-3. Nel periodo dal 15 giugno al 15 settembre di ciascun anno il numero degli accosti riservato al transito destinato alle unita' da diporto, a vela o a motore, condotte da persone con disabilita' o con persone con disabilita' a bordo e' determinato nell'uno per cento dei posti barca disponibili. Negli altri periodi dell'anno il numero dei posti barca e' stabilito come segue:
+3. Nel periodo dal 15 giugno al 15 settembre di ciascun anno il numero degli accosti riservato al transito destinato a natanti e a imbarcazioni da diporto, a vela o a motore, condotte da persone con disabilita' o con persone con disabilita' a bordo e' determinato nell'uno per cento dei posti barca disponibili. Negli altri periodi dell'anno il numero dei posti barca e' stabilito come segue:
 
 a) fino a 80 posti barca: uno;
 
@@ -32,7 +32,7 @@ e) da 400 a 700 posti barca: sei;
 
 f) oltre 700 posti barca: otto.
 
-4. Per la finalita' di cui al comma 3 e' scelta di preferenza una area che risulta di comodo accesso e collocata alla minore distanza possibile dai punti di erogazione di acqua e di energia elettrica. Il posto di ormeggio deve essere riconoscibile mediante la sua delimitazione con strisce gialle dipinte e mediante il simbolo identificativo della destinazione dell'area e deve prevedere una banchina d'accesso con altezza massima di cinquanta centimetri rispetto al livello dell'acqua. In alternativa e' possibile l'utilizzo di un idoneo sistema di pontili galleggianti, collegati a terra, che consentano comodo accesso e uso.
+4. Per la finalita' di cui al comma 3 e' scelta di preferenza una area che risulta di comodo accesso e collocata alla minore distanza possibile dai punti di erogazione di acqua e di energia elettrica. Il posto di ormeggio deve essere riconoscibile mediante la sua delimitazione a terra con strisce gialle dipinte e mediante il simbolo identificativo della destinazione dell'area e deve prevedere sistemi idonei allo specifico attracco che consentano comodo accesso e uso.
 
 5. La persona con disabilita' che conduce l'unita' da diporto o la persona che conduce una unita' da diporto con disabile a bordo, a pena di decadenza dal diritto di ormeggio nell'attracco di cui al comma 3, deve comunicare al concessionario che gestisce l'ormeggio, via radio o via telefono, la data e l'orario del proprio arrivo, con almeno 24 ore di anticipo. In caso di beni del demanio marittimo non in concessione la citata comunicazione e' fatta all'autorita' marittima competente.
 

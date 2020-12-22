@@ -1,33 +1,57 @@
-## Art. 49-octies. · Centri di istruzione per la nautica
+## Art. 49-octies. · (Centri di istruzione per la nautica).
 
-1. Le associazioni nautiche e gli enti a livello nazionale per la gestione delle scuole per il conseguimento delle patenti nautiche, riconosciuti in conformita' a quanto previsto con decreto del Ministro delle infrastrutture e dei trasporti, assumono la denominazione di «Centri di istruzione per la nautica». Per detti enti non e' richiesta la segnalazione certificata in materia di inizio attivita' di cui all'articolo 49-septies, comma 4.
+1. Le associazioni e gli enti nautici di livello nazionale riconosciuti dal Ministero delle infrastrutture e dei trasporti quali centri di istruzione per la nautica possono svolgere senza scopo di lucro attivita' di formazione e di preparazione dei candidati agli esami per il conseguimento delle patenti nautiche.
 
-2. Alla vigilanza amministrativa e tecnica sulle associazioni nautiche e sugli enti di cui al comma 1 provvede il Ministero delle infrastrutture e dei trasporti.
+2. I centri di istruzione per la nautica sono soggetti alla vigilanza amministrativa e tecnica del Ministero delle infrastrutture e dei trasporti.
 
-3. I centri di istruzione per la nautica devono svolgere l'attivita' di formazione dei candidati agli esami per il conseguimento delle patenti nautiche di qualsiasi categoria, possedere una adeguata attrezzatura tecnica e didattica, disporre degli insegnanti di cui all'articolo 49-septies, comma 7, nonche' di una adeguata unita' da diporto, secondo quanto stabilito dal regolamento di attuazione del presente codice.
+3. Le direzioni generali territoriali del Ministero delle infrastrutture e dei trasporti e le Capitanerie di porto, competenti per territorio in relazione al luogo ove sono ubicate, rispettivamente per le acque interne e per le acque marittime nella fascia costiera, effettuano controlli ordinari sull'esercizio dell'attivita' e sulla permanenza dei requisiti da parte delle articolazioni e delle affiliazioni locali dei centri di istruzione per la nautica con cadenza almeno triennale e controlli straordinari a seguito della ricezione di notizie circostanziate circa l'irregolare esercizio dell'attivita'. Qualora, all'esito delle attivita' di controllo, sussistano fondati sospetti in ordine alla prescritta assenza dello scopo di lucro, le predette autorita' interessano la Guardia di Finanza ai sensi dell'articolo 36, quarto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600. Gli esiti dei controlli, da qualsiasi autorita' effettuati, sono comunicati al Ministero delle infrastrutture e dei trasporti.
 
-4. L'attivita' delle articolazioni dei centri di istruzione per la nautica e' sospesa per un periodo da uno a tre mesi quando:
+4. La domanda di riconoscimento quale centro di istruzione per la nautica e' presentata al Ministero delle infrastrutture e dei trasporti dal legale rappresentante dell'ente o dell'associazione nautici di livello nazionale. Il legale rappresentate risponde al predetto Ministero del regolare funzionamento del centro di istruzione per la nautica, nonche' delle sue articolazioni e affiliazioni locali che svolgono tale attivita'.
 
-a) non si svolge regolarmente;
+5. La domanda di riconoscimento quale centro di istruzione per la nautica puo' essere presentata da soggetti che:
 
-b) il rappresentante legale non provvede alla sostituzione degli insegnanti o degli istruttori che non sono piu' in possesso dei requisiti di cui all'articolo 49-septies, comma 7;
+a) sono cittadini italiani, o di uno Stato membro dell'Unione europea o dello Spazio economico europeo ovvero sono cittadini di Paesi terzi in regola con le disposizioni in materia di soggiorno e di lavoro nel territorio dello Stato;
 
-c) il rappresentante legale non ottempera alle disposizioni date dal Direttore generale della Direzione Generale territoriale dei trasporti e dal Capo del compartimento marittimo territorialmente competenti ai fini del regolare funzionamento del centro di istruzione.
+b) hanno compiuto gli anni ventuno;
 
-5. L'esercizio delle articolazioni del centro di istruzione per la nautica e' revocato quando:
+c) sono in possesso di diploma di istruzione secondaria di secondo grado o di titolo di studio estero riconosciuto o dichiarato equipollente dalle competenti autorita' italiane;
 
-a) sono venuti meno i requisiti morali del rappresentante legale e la capacita' finanziaria;
+d) se cittadini stranieri, sono in possesso di un livello di competenza nella conoscenza della lingua italiana pari almeno al livello B2 (livello intermedio superiore) del quadro comune europeo di riferimento per la conoscenza delle lingue (QCER). Il requisito della conoscenza della lingua italiana si intende soddisfatto se l'interessato ha conseguito in Italia il diploma di cui alla lettera c) ovvero e' in possesso della certificazione della conoscenza della lingua italiana come lingua straniera rilasciato da un ente certificatore (CLIQ).
 
-b) viene meno l'attrezzatura tecnica o l'attrezzatura didattica oppure la disponibilita' dell'adeguata unita' da diporto di cui al comma 3;
+e) soddisfano i requisiti morali di cui all'articolo 49-septies, comma 6, del presente codice.
 
-c) sono stati adottati piu' di due provvedimenti di sospensione in un quinquennio;
+6. A ciascun centro di istruzione per la nautica, nonche' a ciascuna sua articolazione o affiliazione locale che svolge tale attivita', e' preposto un responsabile didattico, in possesso dei requisiti di cui al comma 5.
 
-d) l'istruzione e la formazione dei canditati per il conseguimento delle patenti nautiche e' impartita a fine di lucro o al di fuori di quanto disciplinato dal presente articolo.
+7. Ciascun centro di istruzione per la nautica comunica l'elenco delle sue articolazioni o affiliazioni locali che svolgono attivita' di centro di istruzione per la nautica e i nominativi dei relativi responsabili didattici, nonche' ogni loro variazione entro trenta giorni dalla data in cui e' intercorsa, alla Direzione generale territoriale del Ministero delle infrastrutture e dei trasporti e alla Capitaneria di porto nel cui ambito territoriale sono ubicate le articolazioni o affiliazioni locali.
 
-6. In caso di revoca per sopravvenuta carenza dei requisiti morali del rappresentante legale, a quest'ultimo e' parimenti revocata l'idoneita' tecnica. L'interessato puo' conseguire una nuova idoneita' trascorsi cinque anni dalla revoca oppure a seguito di intervenuta riabilitazione.
+8. I centri di istruzione per la nautica svolgono attivita' di formazione e di preparazione dei candidati agli esami per il conseguimento delle patenti nautiche di due o piu' categorie previste dall'articolo 39, comma 6, tra le quali obbligatoriamente quelle di categoria C e D, possiedono un'adeguata attrezzatura tecnica e didattica, dispongono degli insegnanti e degli istruttori di cui al comma 9 e hanno la disponibilita' giuridica di almeno un'unita' da diporto adeguata rispetto al tipo di corsi impartiti.
 
-7. Nel caso in cui l'articolazione del centro di istruzione della nautica e' gestita senza i requisiti prescritti e' prevista la chiusura dello stesso e la cessazione della relativa attivita', ordinata dal Capo del compartimento marittimo territorialmente competente.
+9. Per l'effettuazione dei corsi, il centro di istruzione per la nautica dispone di uno o piu' insegnanti di teoria e, per l'effettuazione delle esercitazioni pratiche, di uno o piu' istruttori, o comunque di uno o piu' soggetti che cumulano entrambe le funzioni. Si applicano le disposizioni di cui all'articolo 49-septies, commi 12, 13 e 14, del presente codice. Il centro di istruzione per la nautica, nonche' le sue articolazioni e affiliazioni locali che svolgono tale attivita', comunicano al Ministero delle infrastrutture e dei trasporti e alle Capitanerie di porto competenti per territorio, i nominativi del personale insegnante e istruttore impiegato e le loro variazioni, comprovando il possesso dei requisiti prescritti.
 
-8. Il Ministro delle infrastrutture e dei trasporti stabilisce, con propri decreti: i requisiti minimi di capacita' finanziaria; i requisiti di idoneita', le modalita' di svolgimento delle verifiche da parte dei compartimenti marittimi; le prescrizioni sui locali e sull'arredamento didattico, anche al fine di consentire l'eventuale svolgimento degli esami, nonche' la durata dei corsi; i programmi di esame per il conseguimento della patente nautica.
+10. Chiunque gestisce un centro di istruzione per la nautica in violazione delle disposizioni di cui al comma 1 o in mancanza dei requisiti di cui al comma 5 e' soggetto alla sanzione amministrativa di cui all'articolo 123, comma 11, del decreto legislativo 30 aprile 1992, n. 285, come aggiornata ai sensi dell'articolo 195, comma 3, del medesimo decreto. Dalla violazione consegue la sanzione amministrativa accessoria dell'interdizione dall'esercizio dell'attivita' di centro di istruzione per la nautica.
 
-9. Ai centri di istruzione per la nautica, si applica l'articolo 49-septies, comma 16.
+11. Chiunque svolge attivita' di insegnamento teorico presso centri di istruzione per la nautica ovvero attivita' di istruzione pratica su unita' da diporto nella disponibilita' di centri di istruzione per la nautica in mancanza dei requisiti di cui all'articolo 49-septies, commi 12, 13 e 14 del presente codice, e' soggetto alla sanzione amministrativa di cui all'articolo 123, comma 12, del decreto legislativo 30 aprile 1992, n. 285, come aggiornata ai sensi dell'articolo 195, comma 3, del medesimo decreto.
+
+12. In caso di esercizio dell'attivita' di centro di istruzione per la nautica in violazione delle disposizioni del regolamento di cui al comma 15 e' adottato provvedimento disciplinare motivato di diffida e di eventuale sospensione dall'esercizio dell'attivita' o di interdizione dall'esercizio dell'attivita' di centro di istruzione per la nautica, nei casi e con le modalita' previsti dal regolamento di cui al comma 15.
+
+13. La sanzione disciplinare dell'interdizione dall'esercizio dell'attivita' di centro di istruzione per la nautica e' obbligatoriamente disposta in caso di perdita dei requisiti morali di cui all'articolo 49-septies, comma 6, del presente codice, da parte del legale rappresentante dell'articolazione o dell'affiliazione locale del centro di istruzione per la nautica.
+
+14. Le sanzioni amministrative e disciplinari in materia di attivita' di centri di istruzione per la nautica sono irrogate dal Ministero delle infrastrutture e dei trasporti o dalle Capitanerie di porto competenti per territorio rispetto al luogo in cui e' stata commessa la violazione, rispettivamente per le acque interne e per le acque marittime, ai sensi della legge 24 novembre 1981, n. 689.
+
+15. Con decreto del Ministro delle infrastrutture e dei trasporti, adottato di concerto con i Ministri dell'economia e delle finanze, dell'istruzione, dello sviluppo economico, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, previa intesa con la Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, e previa acquisizione del parere del Garante per la protezione dei dati personali ai sensi dell'articolo 36, paragrafo 4, del regolamento (UE) 2016/679, sono disciplinate le seguenti materie nonche' i tipi di dati trattati, le operazioni eseguibili, il motivo di interesse pubblico rilevante e le misure di tutela degli interessati:
+
+a) modalita' per il riconoscimento e per l'esercizio della vigilanza amministrativa e tecnica sui centri di istruzione per la nautica da parte del Ministero delle infrastrutture e dei trasporti e delle Capitanerie di porto;
+
+b) modalita' di svolgimento dei controlli di cui al comma 3;
+
+c) modalita' per la presentazione della domanda di riconoscimento quale centro di istruzione per la nautica da parte delle associazioni e degli enti nautici di livello nazionale;
+
+d) requisiti di idoneita';
+
+e) prescrizioni su locali, arredi, dotazioni e strumenti tecnici e didattici, nonche' caratteristiche delle unita' da diporto nella disponibilita' giuridica del centro di istruzione per la nautica in rapporto ai corsi impartiti;
+
+f) modalita' di svolgimento delle attivita' di insegnante teorico e di istruttore pratico;
+
+g) modalita' di svolgimento dell'attivita' di formazione e di preparazione dei candidati agli esami per il conseguimento delle patenti nautiche, ivi compresa la durata dei corsi e delle esercitazioni pratiche;
+
+h) disciplina delle modalita' di diffida o sospensione dall'esercizio dell'attivita' di centro di istruzione della nautica di cui al presente decreto.

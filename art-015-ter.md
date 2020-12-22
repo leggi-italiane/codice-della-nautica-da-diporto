@@ -4,14 +4,12 @@
 
 2. Le modalita' di iscrizione sono determinate con il regolamento di attuazione del presente codice.
 
-3. I documenti di navigazione per le navi di cui al comma 1 sono:
-
-a) la licenza di navigazione di cui all'articolo 22, che abilita la nave alla navigazione marittima internazionale;
+3. I documenti di navigazione per le navi di cui al comma 1 sono: a) la licenza per navi destinate esclusivamente al noleggio per finalita' turistiche redatta su modulo conforme al modello approvato con decreto del Ministero delle infrastrutture e dei trasporti;
 
 b) il ruolino di equipaggio, di cui all'articolo 38;
 
 c) il libro unico di bordo.
 
-4. Il libro unico di bordo di cui al comma 3, lettera c), e' disciplinato con il regolamento di attuazione del presente codice.
+4. La licenza e il libro unico di bordo di cui al comma 3, lettere a) e c), sono disciplinati dal regolamento di attuazione del presente codice.
 
-5. E' fatta salva, per le navi di cui al comma 1, la facolta' di sostituire la licenza di navigazione con l'atto di nazionalita' di cui all'articolo 150 del codice della navigazione, e il ruolino di equipaggio con il ruolo di equipaggio, di cui all'articolo 170 del medesimo codice.
+5. E' fatta salva, per le navi di cui al comma 1, la facolta' di sostituire la licenza di cui al comma 3, lettera a) con l'atto di nazionalita' di cui all'articolo 150 del codice della navigazione, e il ruolino di equipaggio con il ruolo di equipaggio, di cui all'articolo 170 del medesimo codice.
