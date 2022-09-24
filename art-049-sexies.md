@@ -1,4 +1,4 @@
-## Art. 49-sexies. · (Elenco nazionale degli istruttori professionali di vela).
+## Art. 49-sexies. · (Elenco nazionale degli istruttori professionali di vela)
 
 1. E' istituito presso il Ministero delle infrastrutture e dei trasporti l'elenco nazionale degli istruttori professionali di vela.
 
@@ -14,7 +14,7 @@ d) sono in possesso di brevetto o di qualifica professionale che abilita all'ins
 
 e) hanno stipulato la polizza assicurativa a copertura della responsabilita' civile derivante dall'esercizio della professione;
 
-f) se cittadini stranieri, possiedono un livello di competenza nella conoscenza della lingua italiana pari almeno al livello B2 (livello intermedio o superiore) del quadro comune europeo di riferimento per la conoscenza delle lingue (QCER). Il requisito della conoscenza della lingua italiana si intende soddisfatto se l'interessato ha conseguito in Italia il diploma di cui alla lettera b), ovvero e' in possesso della certificazione della conoscenza della lingua italiana come lingua straniera rilasciata da un ente certificatore (CLIQ). Si prescinde dal requisito di competenza nella conoscenza della lingua italiana qualora l'insegnamento sia impartito esclusivamente ad allievi stranieri in lingua inglese o nella loro lingua madre;
+f) se cittadini stranieri, possiedono un livello di competenza nella conoscenza della lingua italiana pari almeno al livello B2 (livello intermedio o superiore) del quadro comune europeo di riferimento per la conoscenza delle lingue (QCER). Il requisito della conoscenza della lingua italiana si intende soddisfatto se l'interessato ha conseguito in Italia il diploma di cui alla lettera b), ovvero e' in possesso della certificazione della conoscenza della lingua italiana come lingua straniera rilasciata da un ente certificatore (CLIQ). La verifica del requisito della conoscenza della lingua italiana puo' essere effettuata solo successivamente al riconoscimento del brevetto o della qualifica professionale di cui alla lettera d) o al riconoscimento della qualifica professionale di cui al decreto legislativo 9 novembre 2007, n. 206. Si prescinde dal requisito di competenza nella conoscenza della lingua italiana qualora l'insegnamento sia impartito ad allievi stranieri nella loro lingua madre.
 
 g) certificato di idoneita' psichica e fisica di cui all'articolo 49-quinquies, comma 10, lettera e), ovvero rilasciato da un'autorita' competente di un altro Stato membro dell'Unione europea in cui il brevetto o la qualifica professionale sono stati conseguiti.
 

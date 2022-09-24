@@ -1,6 +1,8 @@
-## Art. 49-quinquies. · (Istruttore professionale di vela).
+## Art. 49-quinquies. · (Istruttore professionale di vela)
 
-1. E' istruttore professionale di vela colui che, in cambio di un corrispettivo o una retribuzione, insegna le diverse tecniche della navigazione a vela e istruisce alla pratica velica nelle acque marittime e in quelle interne anche per la preparazione dei candidati agli esami per il conseguimento delle patenti nautiche. L'attivita' dell'istruttore professionale di vela puo' essere esercitata anche in modo non esclusivo e non continuativo purche' abitualmente e non occasionalmente.
+1. E' istruttore professionale di vela colui che, in cambio di un corrispettivo o una retribuzione, insegna le diverse tecniche della navigazione a vela e istruisce alla pratica velica nelle acque marittime e in quelle interne anche per la preparazione dei candidati agli esami per il conseguimento delle patenti nautiche. L'attivita' dell'istruttore professionale di vela puo' essere esercitata anche in modo non esclusivo e non continuativo anche su base temporanea o occasionale.
+
+1-bis. All'esercizio della professione di istruttore professionale di vela si applicano, per i profili ivi disciplinati, il decreto legislativo 9 novembre 2007, n. 206, per i cittadini di Stati dell'Unione europea o dello Spazio economico europeo o svizzeri, nonche' l'articolo 49 del decreto del Presidente della Repubblica 31 agosto 1999, n. 394, per i cittadini di Paesi terzi.
 
 2. L'iscrizione e la permanenza nell'elenco nazionale degli istruttori professionali di vela di cui all'articolo 49-sexies e' condizione per l'esercizio della professione e per l'uso del titolo.
 
