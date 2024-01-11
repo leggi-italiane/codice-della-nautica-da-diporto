@@ -28,7 +28,7 @@
 - [Art. 25.](art-025.md)
 - [Art. 26. · Certificato di sicurezza e certificato di idoneita' al noleggio](art-026.md)
 - [Art. 26-bis. · Controlli di sicurezza della navigazione da diporto in mare](art-026-bis.md)
-- [Art. 27. · (Natanti da diporto e moto d'acqua).](art-027.md)
+- [Art. 27. · (Natanti da diporto e moto d'acqua)](art-027.md)
 - [Art. 27-bis. · (Unita' da diporto a controllo remoto).](art-027-bis.md)
 - [Art. 28. · Potenza dei motori](art-028.md)
 - [Art. 29. · Apparati ricetrasmittenti di bordo e dotazioni di sicurezza](art-029.md)
