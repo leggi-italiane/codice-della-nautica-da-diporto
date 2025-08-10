@@ -33,6 +33,7 @@
 - [Art. 28. · Potenza dei motori](art-028.md)
 - [Art. 29. · Apparati ricetrasmittenti di bordo e dotazioni di sicurezza](art-029.md)
 - [Art. 30. · Manifestazioni sportive](art-030.md)
+- [Art. 30-bis. · (Navigazione di prototipi a uso sportivo).](art-030-bis.md)
 - [Art. 31. · Navigazione temporanea](art-031.md)
 - [Art. 32. · Autorizzazione alla navigazione temporanea](art-032.md)
 - [Capo III Persone trasportabili ed equipaggio](altro/chp_VI.md)
