@@ -44,7 +44,7 @@ f) oltre 700 posti barca: otto.
 
 9. In occasione di manifestazioni sportive o mostre, i posti di ormeggio riservati al transito possono essere utilizzati dalle unita' partecipanti alle gare o presentate per l'esposizione.
 
-10. Negli altri beni del demanio marittimo non in regime di concessione destinati alla navigazione e al trasporto marittimo, con ordinanza del capo del circondario marittimo competente e' disciplinata la riserva per gli accosti alle unita' da diporto in transito o che approdano per rifugio. Con la medesima ordinanza, al fine di garantire la sicurezza portuale e della navigazione, sono altresi' individuati sistemi di regolazione degli accessi alle isole minori da parte dei passeggeri delle unita' da diporto adibite a noleggio e trasporto passeggeri.
+10. Negli altri beni del demanio marittimo non in regime di concessione destinati alla navigazione e al trasporto marittimo, con ordinanza del capo del circondario marittimo competente e' disciplinata la riserva per gli accosti alle unita' da diporto in transito o che approdano per rifugio. Con la medesima ordinanza, al fine di garantire la sicurezza portuale e della navigazione, sono altresi' individuati sistemi di regolazione degli accessi alle isole minori da parte dei passeggeri delle unita' da diporto adibite a noleggio e trasporto passeggeri nonche' l'accosto per lo sbarco e l'imbarco dei passeggeri di natanti e imbarcazioni da diporto adibiti a noleggio.
 
 11. Il capo del circondario marittimo, con riferimento alla compatibilita' delle strutture dedicate alla nautica da diporto di cui all'articolo 2, comma 1, del decreto del Presidente della Repubblica 2 dicembre 1997, n. 509, con gli interessi marittimi e con la sicurezza della navigazione esprime il parere di competenza.
 

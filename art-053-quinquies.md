@@ -10,7 +10,7 @@ c) per le violazioni di cui all'articolo 53-ter, comma 2;
 
 d) per le violazioni di cui all'articolo 53-quater, comma 1;
 
-e) per le violazioni di cui all'articolo 55, comma 3;
+e) per le violazioni di cui all'articolo 55, comma 1, e all'articolo 55-bis;
 
 f) nei casi in cui le violazioni di cui all'articolo 53, comma 9, sono reiterate nei due anni dal compimento della prima violazione.
 

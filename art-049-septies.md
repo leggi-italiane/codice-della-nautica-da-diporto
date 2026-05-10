@@ -1,4 +1,4 @@
-## Art. 49-septies. · (Scuole nautiche ).
+## Art. 49-septies. · (Scuole nautiche )
 
 1. Le scuole per l'educazione marinaresca, la formazione e la preparazione dei candidati agli esami per il conseguimento delle patenti nautiche sono denominate scuole nautiche. L'attivita' di scuola nautica e' esercitata nella forma dell'impresa o del consorzio di imprese.
 
@@ -54,13 +54,11 @@ b) sono in possesso di diploma di istruzione secondaria di secondo grado o di ti
 
 c) sono in possesso dei requisiti morali di cui al comma 6, ad eccezione di quelli inerenti il diritto fallimentare, e non hanno riportato condanne per delitti contro la moralita' pubblica e il buon costume;
 
-d) se istruttori pratici, sono in possesso di certificato di idoneita' psichica e fisica rilasciato dai medici della Federazione medico-sportiva italiana o dal personale e dalle strutture pubbliche e private convenzionate ai sensi dell'articolo 5 del decreto-legge 30 dicembre 1979, n. 663, convertito, con modificazioni, dalla legge 29 febbraio 1980, n. 33, e delle relative disposizioni di attuazione;
+d) se istruttori pratici, sono in possesso del certificato di idoneita' sportiva non agonistica rilasciato dal medico di medicina generale;
 
 e) se cittadini stranieri, sono in possesso di un livello di competenza nella conoscenza della lingua italiana pari almeno al livello B2 (livello intermedio superiore) del quadro comune europeo di riferimento per la conoscenza delle lingue (QCER). Il requisito della conoscenza della lingua italiana si intende soddisfatto se l'interessato ha conseguito in Italia il diploma di cui alla lettera b), ovvero e' in possesso della certificazione della conoscenza della lingua italiana come lingua straniera rilasciato da un ente certificatore (CLIQ).
 
-15. Le scuole nautiche possono richiedere all'autorita' marittima o all'ufficio motorizzazione civile del Ministero delle infrastrutture e dei trasporti, competenti per territorio, che gli esami per il conseguimento delle patenti nautiche, con un numero di candidati non inferiore a dieci, vengano svolti presso le loro sedi.
-
-Le spese di viaggio e di missione per i componenti delle commissioni di esame sono a carico dei richiedenti.
+15. Le scuole nautiche possono richiedere all'autorita' marittima o all'ufficio motorizzazione civile del Ministero delle infrastrutture e dei trasporti, competenti per territorio, che gli esami per il conseguimento delle patenti nautiche, con un numero di candidati non inferiore a dieci, vengano svolti presso le loro sedi. Le spese di viaggio e di missione per i componenti delle commissioni di esame sono a carico dei richiedenti.
 
 16. Chiunque gestisce una scuola nautica senza la segnalazione certificata di inizio attivita' o in mancanza dei requisiti di cui al comma 4 e' soggetto alla sanzione amministrativa di cui all'articolo 123, comma 11, del decreto legislativo 30 aprile 1992, n. 285, come aggiornata ai sensi dell'articolo 195, comma 3, del medesimo decreto.
 
